@@ -1,0 +1,37 @@
+/* Scoped Theme Demonstrations for /directions/<slug>/ */
+
+.sl-dir-demo-calibrated-slate {
+  background: #0d1014;
+  color: #f1efe9;
+  border: 1px solid rgba(241, 239, 233, 0.22);
+}
+
+.sl-dir-demo-calibrated-slate .sl-eyebrow {
+  color: #d89643;
+}
+
+.sl-dir-demo-monograph-atelier {
+  background: #f7f4ec;
+  color: #17191c;
+  border: 1px solid rgba(23, 25, 28, 0.22);
+}
+
+.sl-dir-demo-monograph-atelier .sl-eyebrow {
+  color: #a54328;
+}
+
+.sl-dir-demo-harmonic-field {
+  background: #eef1ee;
+  color: #121719;
+  border: 1px solid rgba(18, 23, 25, 0.2);
+}
+
+.sl-dir-demo-harmonic-field .sl-eyebrow {
+  color: #395b53;
+}
+
+.sl-dir-demo-optical-vernier {
+  background: #101418;
+  color: #f2efe9;
+  border: 1px solid rgba(216, 154, 75, 0.45);
+}

@@ -1,0 +1,51 @@
+/* Sequence Labs — Optical Vernier Design System Tokens */
+
+:root {
+  /* Archival Monograph (Light Reading Chambers) */
+  --sl-paper: #f5f2eb;
+  --sl-paper-2: #eae5da;
+  --sl-paper-3: #dfd9cc;
+  --sl-ink: #15191d;
+  --sl-ink-muted: #464e56;
+  --sl-hairline-light: rgba(21, 25, 29, 0.14);
+  --sl-hairline-light-strong: rgba(21, 25, 29, 0.28);
+
+  /* Observatory Workbench (Dark Optical Chambers) */
+  --sl-slate: #101418;
+  --sl-slate-2: #181f26;
+  --sl-slate-3: #222b34;
+  --sl-bone: #f2efe9;
+  --sl-bone-muted: #b6bec5;
+  --sl-hairline-dark: rgba(242, 239, 233, 0.15);
+  --sl-hairline-dark-strong: rgba(242, 239, 233, 0.3);
+
+  /* Calibrated Mineral & Tungsten Accents */
+  --sl-ochre-light: #945616;     /* >= 5.3:1 on #F5F2EB */
+  --sl-brass-dark: #d89a4b;      /* >= 7.6:1 on #101418 */
+  --sl-verdigris-light: #1a6461; /* >= 6.2:1 on #F5F2EB */
+  --sl-verdigris-dark: #54b2ad;  /* >= 7.5:1 on #101418 */
+  --sl-sienna-light: #9e3820;    /* >= 6.1:1 on #F5F2EB */
+  --sl-sienna-dark: #e47c63;     /* >= 6.2:1 on #101418 */
+
+  /* Typography Stacks (Editorial Serif + Neutral UI Sans + Tabular Monospace) */
+  --sl-font-display: 'Bitstream Charter', 'Georgia', 'Liberation Serif', 'Times New Roman', serif;
+  --sl-font-sans: 'Liberation Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --sl-font-mono: 'Liberation Mono', ui-monospace, 'SFMono-Regular', 'DejaVu Sans Mono', monospace;
+
+  /* Fluid Type Scale (390px -> 1440px) */
+  --sl-text-xs: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+  --sl-text-sm: clamp(0.875rem, 0.85rem + 0.12vw, 0.9375rem);
+  --sl-text-base: clamp(1rem, 0.96rem + 0.16vw, 1.0625rem);
+  --sl-text-lg: clamp(1.125rem, 1.06rem + 0.28vw, 1.25rem);
+  --sl-text-xl: clamp(1.375rem, 1.24rem + 0.55vw, 1.7rem);
+  --sl-text-2xl: clamp(1.75rem, 1.48rem + 1.1vw, 2.45rem);
+  --sl-text-3xl: clamp(2.15rem, 1.65rem + 2.1vw, 3.55rem);
+
+  /* Spacing & Layout */
+  --sl-max-w: 1320px;
+  --sl-measure: 68ch;
+  --sl-gutter: clamp(1rem, 3vw, 2.5rem);
+  --sl-radius-sm: 2px;
+  --sl-radius: 4px;
+  --sl-transition: 160ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
