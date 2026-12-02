@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-02T02:51:02.508Z",
+  "environment": "staging",
+  "routeCount": 29,
+  "routes": [
+    "/",
+    "/experiments/",
+    "/experiments/aperture-caustics/",
+    "/experiments/chladni-resonance/",
+    "/experiments/morphogenetic-advection/",
+    "/experiments/parametric-grid-synthesis/",
+    "/sandboxes/",
+    "/sandboxes/agentic-orchestrator/",
+    "/sandboxes/feasibility-matrix/",
+    "/sandboxes/discovery-inspector/",
+    "/products/",
+    "/products/optical-token-calibrator/",
+    "/products/entity-graph-composer/",
+    "/products/epistemic-brief-generator/",
+    "/notes/",
+    "/notes/graceful-frontier-graphics/",
+    "/notes/deterministic-first-generative-ui/",
+    "/notes/epistemic-boundaries-universal-discovery/",
+    "/notes/evaluating-emerging-tech-without-hype/",
+    "/benchmarks/",
+    "/studio/",
+    "/collaborate/",
+    "/directions/",
+    "/directions/optical-vernier/",
+    "/directions/calibrated-slate/",
+    "/directions/monograph-atelier/",
+    "/directions/harmonic-field/",
+    "/review/",
+    "/404.html"
+  ],
+  "assets": {
+    "js": {
+      "file": "/assets/app-BkBbdsHV.js",
+      "rawBytes": 84752,
+      "gzipBytes": 28965
+    },
+    "css": {
+      "file": "/assets/style-f05gxGug.css",
+      "rawBytes": 19669,
+      "gzipBytes": 4228
+    },
+    "homeHtml": {
+      "file": "/index.html",
+      "rawBytes": 37927,
+      "gzipBytes": 7907
+    }
+  }
+}

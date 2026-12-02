@@ -1,0 +1,700 @@
+{
+  "executedAt": "2026-12-02T02:49:25.111Z",
+  "environmentNote": "Executed in headless Google Chrome on Ubuntu 24.04 Linux VM (software graphics fallback expected). Results validate DOM, layout, accessibility, JS runtime, and Canvas2D parity; physical iOS/Android GPU thermal performance is NOT claimed from this run.",
+  "desktopViewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "mobileViewport": {
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2,
+    "hasTouch": true
+  },
+  "desktopRoutes": [
+    {
+      "route": "/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": {
+        "w": 463,
+        "h": 480
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/experiments/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/experiments/aperture-caustics/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": {
+        "w": 737,
+        "h": 480
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/experiments/chladni-resonance/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": {
+        "w": 737,
+        "h": 480
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/experiments/morphogenetic-advection/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": {
+        "w": 737,
+        "h": 480
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/experiments/parametric-grid-synthesis/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": {
+        "w": 737,
+        "h": 480
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/sandboxes/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/sandboxes/agentic-orchestrator/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/sandboxes/feasibility-matrix/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/sandboxes/discovery-inspector/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/products/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/products/optical-token-calibrator/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/products/entity-graph-composer/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/products/epistemic-brief-generator/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/notes/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/notes/graceful-frontier-graphics/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/notes/deterministic-first-generative-ui/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/notes/epistemic-boundaries-universal-discovery/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/notes/evaluating-emerging-tech-without-hype/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/benchmarks/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/studio/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/collaborate/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/directions/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/directions/optical-vernier/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": {
+        "w": 1180,
+        "h": 270
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/directions/calibrated-slate/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": {
+        "w": 1180,
+        "h": 270
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/directions/monograph-atelier/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": {
+        "w": 1180,
+        "h": 270
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/directions/harmonic-field/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": {
+        "w": 1180,
+        "h": 270
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/review/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "h1s": 1,
+      "hasMain": true,
+      "hasSkip": true,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "robotsMeta": "noindex, nofollow",
+      "canvasDims": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    }
+  ],
+  "mobileRoutes": [
+    {
+      "route": "/",
+      "status": 200,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "h1s": 1,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/experiments/aperture-caustics/",
+      "status": 200,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "h1s": 1,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/experiments/chladni-resonance/",
+      "status": 200,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "h1s": 1,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/sandboxes/agentic-orchestrator/",
+      "status": 200,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "h1s": 1,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/sandboxes/feasibility-matrix/",
+      "status": 200,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "h1s": 1,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/products/optical-token-calibrator/",
+      "status": 200,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "h1s": 1,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/notes/graceful-frontier-graphics/",
+      "status": 200,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "h1s": 1,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/benchmarks/",
+      "status": 200,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "h1s": 1,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/studio/",
+      "status": 200,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "h1s": 1,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/collaborate/",
+      "status": 200,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "h1s": 1,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "route": "/directions/",
+      "status": 200,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "h1s": 1,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "ok": true
+    }
+  ],
+  "interactiveFlows": {
+    "experiment_controls_and_motion_toggle": {
+      "passed": true,
+      "detail": {
+        "expState": {
+          "hash": "#seed=80273&blades=3&dispersion=0.85&exposure=1.15&focal=1.35",
+          "backend": "Canvas2D",
+          "bladesVal": "3"
+        },
+        "motionState": {
+          "pressed": "true",
+          "dataset": "still"
+        }
+      }
+    },
+    "agentic_workflow_simulator": {
+      "passed": true,
+      "detail": {
+        "singleOutcome": "Silent Failure / Uncaught Drift",
+        "governedOutcome": "Completed Safely",
+        "compareRows": 3
+      }
+    },
+    "feasibility_to_collaborate_staging_inquiry": {
+      "passed": true,
+      "detail": {
+        "prefillVisible": true,
+        "receiptSnippet": "{\n  \"ok\": true,\n  \"mode\": \"staging-dry-run\",\n  \"receiptId\": \"SL-STG-MX5J2M42\",\n  \"receivedAt\": \"2026-12-02T02:49:52.754Z\",\n  \"deliveredExternalEmail\": false,\n  \"writtenToProductionCrm\": false,\n  \"notice\": \"Isolated local staging preview validated your sprint b"
+      }
+    },
+    "discovery_inspector_live_and_manifests": {
+      "passed": true,
+      "detail": {
+        "hasResearchOrg": true,
+        "manifestsFetched": true
+      }
+    },
+    "product_utility_optical_calibrator": {
+      "passed": true,
+      "detail": {
+        "optRatio": "15.8:1"
+      }
+    },
+    "client_benchmark_suite": {
+      "passed": true,
+      "detail": {
+        "idleText": "Status: Idle — awaiting user trigger. No measurements recorded yet.",
+        "doneStatus": "Status: Completed at 2026-12-02T02:49:55.884Z. Measured live in this session."
+      }
+    },
+    "mobile_navigation_drawer": {
+      "passed": true,
+      "detail": {
+        "drawerOpen": true,
+        "drawerClosed": true
+      }
+    }
+  },
+  "screenshots": [
+    "docs/evidence/desktop-home.png",
+    "docs/evidence/desktop-experiment-caustics.png",
+    "docs/evidence/desktop-experiment-chladni.png",
+    "docs/evidence/desktop-sandbox-agentic.png",
+    "docs/evidence/desktop-sandbox-feasibility.png",
+    "docs/evidence/desktop-products.png",
+    "docs/evidence/desktop-benchmarks.png",
+    "docs/evidence/desktop-directions.png",
+    "docs/evidence/desktop-review.png",
+    "docs/evidence/desktop-benchmarks-completed.png",
+    "docs/evidence/mobile-home.png",
+    "docs/evidence/mobile-experiment.png",
+    "docs/evidence/mobile-drawer-open.png"
+  ],
+  "videos": [
+    "docs/evidence/desktop-interaction.webm",
+    "docs/evidence/mobile-interaction.webm"
+  ],
+  "totals": {
+    "routeChecks": 39,
+    "failedRouteChecks": 0,
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "overflowViolations": 0,
+    "interactiveFlowsPassed": 7,
+    "interactiveFlowsFailed": 0
+  }
+}
