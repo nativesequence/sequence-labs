@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-prod-verify/
+.wrangler/
+.env
+.env.*
+*.log
+.DS_Store

@@ -1,0 +1,28 @@
+{
+  "name": "sequence-labs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Sequence Labs — Applied R&D laboratory, interactive experimentation studio, product incubator, and commercial innovation arm of Native Sequence.",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build:client": "vite build",
+    "build:ssg": "SITE_ENV=staging tsx scripts/build-ssg.ts",
+    "build": "npm run build:client && npm run build:ssg",
+    "build:prod-verify": "SITE_ENV=production OUT_DIR=dist-prod-verify tsx scripts/build-ssg.ts",
+    "guard": "node scripts/deploy-guard.mjs",
+    "test": "tsx --test tests/suite.test.ts",
+    "preview:staging": "node scripts/preview-server.mjs",
+    "validate:browser": "node scripts/validate-browser.mjs",
+    "verify:all": "npm run typecheck && npm run build && npm run build:prod-verify && npm run guard && npm run test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@webgpu/types": "^0.1.50",
+    "playwright-core": "^1.51.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}
