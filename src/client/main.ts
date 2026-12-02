@@ -328,7 +328,8 @@ function hydrateFeasibilitySandbox(): void {
     }
     const collabLink = document.getElementById('fm-collaborate-link') as HTMLAnchorElement | null;
     if (collabLink) {
-      collabLink.href = `/collaborate/${latest.collaborateQueryString}`;
+      const basePath = document.documentElement.dataset.basePath || '';
+      collabLink.href = `${basePath}/collaborate/${latest.collaborateQueryString}`;
     }
   };
 
@@ -423,9 +424,13 @@ function hydrateDiscoverySandbox(): void {
 
   document.getElementById('di-probe-manifests-btn')?.addEventListener('click', async () => {
     if (!manifestOut) return;
+    const basePath = document.documentElement.dataset.basePath || '';
     manifestOut.innerHTML = '<p class="mono">Fetching /llms.txt and /lab-manifest.json...</p>';
     try {
-      const [llmsRes, manifestRes] = await Promise.all([fetch('/llms.txt'), fetch('/lab-manifest.json')]);
+      const [llmsRes, manifestRes] = await Promise.all([
+        fetch(`${basePath}/llms.txt`),
+        fetch(`${basePath}/lab-manifest.json`),
+      ]);
       const llmsText = llmsRes.ok ? await llmsRes.text() : `HTTP ${llmsRes.status}`;
       const manifestText = manifestRes.ok ? await manifestRes.text() : `HTTP ${manifestRes.status}`;
       manifestOut.innerHTML = `
@@ -705,12 +710,42 @@ function hydrateCollaborateForm(): void {
       return;
     }
 
+    const emitStaticDryRunReceipt = () => {
+      const localReceipt = {
+        ok: true,
+        mode: 'staging-dry-run-static-preview',
+        receiptId: `SL-STG-${Date.now().toString(36).toUpperCase()}`,
+        deliveredExternalEmail: false,
+        writtenToProductionCrm: false,
+        receivedAt: new Date().toISOString(),
+        endpoint,
+        notice:
+          'Static staging preview validated your sprint brief client-side. No external email was transmitted and no production systems were touched.',
+        validatedPayload: {
+          name: payload.name,
+          organization: payload.organization,
+          sprintShape: payload.sprintShape,
+          objectiveChars: payload.objective.length,
+          hasPrefilledContext: payload.sourceContext.length > 0,
+        },
+      };
+      if (receiptPre) {
+        receiptPre.textContent = JSON.stringify(localReceipt, null, 2);
+      }
+      announcePolite('Staging dry-run inquiry receipt generated locally. No external email was sent.');
+    };
+
     try {
       const response = await fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
       });
+      const contentType = response.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        emitStaticDryRunReceipt();
+        return;
+      }
       const json = (await response.json()) as Record<string, unknown>;
       if (!response.ok) {
         if (errEl) errEl.textContent = String(json.error || `Request rejected (HTTP ${response.status})`);
@@ -720,21 +755,7 @@ function hydrateCollaborateForm(): void {
       }
       announcePolite('Staging dry-run inquiry receipt received. No external email was sent.');
     } catch {
-      // Static offline fallback receipt when served without Worker runtime
-      const localReceipt = {
-        ok: true,
-        mode: 'staging-dry-run-offline-fallback',
-        deliveredExternalEmail: false,
-        receivedAt: new Date().toISOString(),
-        endpoint,
-        validatedPayload: {
-          ...payload,
-          email: '[validated-redacted-in-staging]',
-        },
-      };
-      if (receiptPre) {
-        receiptPre.textContent = JSON.stringify(localReceipt, null, 2);
-      }
+      emitStaticDryRunReceipt();
     }
   });
 }

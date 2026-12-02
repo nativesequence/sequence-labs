@@ -120,7 +120,7 @@ export function renderDocument(
     : '';
 
   return `<!DOCTYPE html>
-<html lang="en" data-env="${escapeHtml(profile.env)}" data-page="${escapeHtml(meta.pageType)}">
+<html lang="en" data-env="${escapeHtml(profile.env)}" data-page="${escapeHtml(meta.pageType)}" data-base-path="">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />

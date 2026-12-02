@@ -44,9 +44,21 @@ import {
 
 const ROOT = resolve(process.cwd());
 const SITE_ENV = resolveSiteEnv(process.env.SITE_ENV);
-const PROFILE = getSiteProfile(SITE_ENV);
+const BASE_PATH = (process.env.BASE_PATH || '').replace(/\/+$/, '');
+const BASE_PROFILE = getSiteProfile(SITE_ENV);
+const PROFILE =
+  BASE_PATH && process.env.CANONICAL_ORIGIN
+    ? { ...BASE_PROFILE, canonicalOrigin: process.env.CANONICAL_ORIGIN.replace(/\/+$/, '') }
+    : BASE_PROFILE;
 const OUT_DIR = resolve(ROOT, process.env.OUT_DIR || 'dist');
 const CLIENT_DIST = resolve(ROOT, 'dist');
+
+function applyBasePath(html: string, basePath: string): string {
+  if (!basePath) return html;
+  return html
+    .replace('data-base-path=""', `data-base-path="${basePath}"`)
+    .replace(/(href|src)="\/(?!\/)/g, `$1="${basePath}/`);
+}
 
 interface ViteManifestEntry {
   file: string;
@@ -369,7 +381,7 @@ function buildAllRoutes(assets: AssetManifest): string[] {
 
   const emittedPaths: string[] = [];
   for (const r of routes) {
-    const html = renderDocument(PROFILE, r.meta, assets, r.body);
+    const html = applyBasePath(renderDocument(PROFILE, r.meta, assets, r.body), BASE_PATH);
     writeRoute(r.meta.path, html);
     emittedPaths.push(r.meta.path);
   }
@@ -378,7 +390,7 @@ function buildAllRoutes(assets: AssetManifest): string[] {
 }
 
 function writeAudit(assets: AssetManifest, routes: string[]): void {
-  if (PROFILE.env !== 'staging') return;
+  if (PROFILE.env !== 'staging' || BASE_PATH) return;
   const jsPath = join(OUT_DIR, assets.jsHref.replace(/^\/+/, ''));
   const cssPath = join(OUT_DIR, assets.cssHref.replace(/^\/+/, ''));
   const jsBuf = readFileSync(jsPath);
@@ -422,6 +434,7 @@ function main(): void {
   writeFileSync(join(OUT_DIR, '_headers'), buildHeadersFile(PROFILE), 'utf8');
   writeFileSync(join(OUT_DIR, 'llms.txt'), buildLlmsTxt(PROFILE), 'utf8');
   writeFileSync(join(OUT_DIR, 'lab-manifest.json'), buildLabManifestJson(PROFILE), 'utf8');
+  writeFileSync(join(OUT_DIR, '.nojekyll'), '\n', 'utf8');
   writeFileSync(
     join(OUT_DIR, 'favicon.svg'),
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#101418"/><rect x="4" y="4" width="56" height="56" fill="none" stroke="#D89A4B" stroke-width="2.5"/><text x="32" y="40" text-anchor="middle" fill="#F2EFE9" font-family="monospace" font-size="26" font-weight="700">SL</text></svg>\n`,

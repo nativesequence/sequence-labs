@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:51:02.508Z",
+  "generatedAt": "2026-12-02T04:29:42.952Z",
   "environment": "staging",
   "routeCount": 29,
   "routes": [
@@ -35,9 +35,9 @@
   ],
   "assets": {
     "js": {
-      "file": "/assets/app-BkBbdsHV.js",
-      "rawBytes": 84752,
-      "gzipBytes": 28965
+      "file": "/assets/app-7xK9hfDU.js",
+      "rawBytes": 85400,
+      "gzipBytes": 29168
     },
     "css": {
       "file": "/assets/style-f05gxGug.css",
@@ -46,8 +46,8 @@
     },
     "homeHtml": {
       "file": "/index.html",
-      "rawBytes": 37927,
-      "gzipBytes": 7907
+      "rawBytes": 37945,
+      "gzipBytes": 7918
     }
   }
 }
